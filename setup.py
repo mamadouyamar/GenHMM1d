@@ -7,8 +7,7 @@ Created on Tue Sep 22 20:43:42 2020
 import setuptools
 
 
-with open('README.md') as f:
-    long_description = ''.join(f.readlines())
+with open('README.md', encoding='utf-8') as f:
 
 
 setuptools.setup(
